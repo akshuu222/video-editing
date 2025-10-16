@@ -1,0 +1,2 @@
+to get info about a video file in json format
+ ffprobe -v quiet -print_format json -show_format -show_streams <videofile_name>
